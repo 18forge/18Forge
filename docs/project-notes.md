@@ -56,9 +56,9 @@
 - 2026-12-18: The Vercel CLI on the Mac is signed in to an account outside the 18-forge team; deployments go through the Vercel connector instead.
 - 2026-12-18: Cause found and fixed. The Vercel Supabase integration (supabase-pink-xylophone, never used by the code) was paused for inactivity, and every build stopped while Vercel tried to provision it and a Supabase preview branch. Sacha deleted that database in Vercel. The look-pass preview then built: https://18forge-2erynzbyw-18-forge.vercel.app (dpl_2ZJ2HDbkB568dhFXkGi86Zfh7cXw, behind Vercel login). Builds now work, so the next push to main goes live with the redesign.
 - 2026-12-18: On Sacha's yes, look-pass merged into main; production build dpl_8obwRuQEWPi1Dz8794e4NTSFc83Q is live on 18forge.com with the redesign.
+- 2026-12-18: Ta-nnin is live at https://ta-nnin.be (Sacha). "Online Soon" removed (soon: false, status Live), link and domain point to ta-nnin.be, new picture captured from the live site (EN / NL / FR switch, gift vouchers). Copy: the home card says the site is in English, Dutch and French; the portfolio write-up adds French and lists what the team runs from its admin: wine list, food and bar menus, events, gift vouchers (sold with real payments since 8 December), table bookings and closed days. Stock and opening hours left out: the admin only marks dishes sold out and sets closed days.
 
 ## Open items
 
 
-- Selected work: when ta-nnin.be launches, swap the Ta-nnin url and domain in app/content.ts and drop soon: true. Write-ups come from each project's own notes; screenshots are in public/work.
 - Assistant: Sacha to choose the model and add ANTHROPIC_API_KEY (and ASSISTANT_MODEL if not the default) on Production in Vercel, then redeploy.
