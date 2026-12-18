@@ -48,9 +48,9 @@
 
 - 2026-12-18: Five old feature branches with tool names deleted from GitHub (their work was already on main). A copy is kept on the computer they were removed from as local backup/project-thread-* branches. Main still shows one old merge message naming one of them (PR #17); rewriting it would need a force-push to main.
 
+- 2026-12-18: Next.js 16.4.0 to 16.4.6 (critical advisories, including one in the image optimizer the portfolio pictures now use), and the semver it pulls in through sharp updated. npm audit shows no vulnerabilities. Merged audit-fixes into main on Sacha's go, which deploys 18forge.com. The new hero headline and subhead are live and still open to Sacha's wording.
+
 ## Open items
 
 - Selected work: when ta-nnin.be launches, swap the Ta-nnin url and domain in app/content.ts and drop soon: true. Write-ups come from each project's own notes; screenshots are in public/work.
-- audit-fixes branch: Sacha to review the preview and the new copy, then merge (merging deploys 18forge.com).
-- Next.js 16.4.0 is flagged by a security advisory; one local build stopped on it. Upgrade before the next production build.
 - Assistant: Sacha to choose the model and add ANTHROPIC_API_KEY (and ASSISTANT_MODEL if not the default) on Production in Vercel, then redeploy.
