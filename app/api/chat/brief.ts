@@ -15,8 +15,7 @@ import {
 // so the two never drift apart.
 const facts = [
   `Name: ${site.name}. Contact: ${site.contactEmail}.`,
-  `${hero.eyebrow}. Disciplines: ${hero.disciplines}.`,
-  `${hero.headline} ${hero.headlineAccent}`,
+  hero.headline,
   hero.subhead,
   "",
   `${about.title} ${about.intro}`,
@@ -29,16 +28,16 @@ const facts = [
       `- ${d.title}: ${d.summary} ${d.body} Includes: ${d.capabilities.map((c) => `${c.name} (${c.note})`).join("; ")}.`,
   ),
   "",
-  `${machinery.kicker}. ${machinery.title} ${machinery.body}`,
+  `${machinery.label}. ${machinery.title} ${machinery.body}`,
   ...machinery.examples.map((e) => `- ${e}`),
   "",
-  `${work.kicker} (${work.intro}) Shown at ${site.title} ${work.path}:`,
+  `Selected work: ${work.title} (${work.intro}) Shown at ${site.title} ${work.path}:`,
   ...work.items.map(
     (w) =>
       `- ${w.name} (${w.concept ? `${workPage.conceptLabel}, not client work` : w.label}, ${w.url}${w.soon ? `, ${work.soon}` : ""}): ${w.about.join(" ")} What we did: ${w.role}.`,
   ),
   "",
-  `${houses.kicker}:`,
+  `Who we work for: ${houses.title}`,
   ...houses.items.map((h) => `- ${h.title}: ${h.body}`),
   houses.footnote,
   "",

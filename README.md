@@ -43,8 +43,8 @@ from commenting on GitHub.
 ## Environment variables
 
 The site needs **no** environment variables to build or run; the page is
-static. Setting `ANTHROPIC_API_KEY` turns on the assistant (the small chat
-button in the bottom right corner). Without it the button is simply not shown.
+static. Setting `ANTHROPIC_API_KEY` turns on the assistant (the
+"Ask us" link in the header). Without it the link is simply not shown.
 The page checks for the key when it is built, so redeploy after adding it.
 
 | Variable            | Where it's used | Required |

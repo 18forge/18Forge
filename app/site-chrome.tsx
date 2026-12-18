@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { closing, footer, nav, site, work, type WorkItem } from "./content";
 import { BackToTop } from "./back-to-top";
 import { Chat } from "./chat";
@@ -18,8 +19,6 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       <main id="content">{children}</main>
       <SiteFooter />
       <BackToTop label={footer.backToTop} />
-      {/* The assistant only appears once its API key is set on the host. */}
-      {process.env.ANTHROPIC_API_KEY && <Chat />}
     </>
   );
 }
@@ -34,6 +33,13 @@ function SiteHeader() {
           Forge
         </a>
         <SiteNav />
+        <div className="header-actions">
+          {/* The assistant only appears once its API key is set on the host. */}
+          {process.env.ANTHROPIC_API_KEY && <Chat />}
+          <a className="header-email" href={mailto}>
+            {site.contactEmail}
+          </a>
+        </div>
       </div>
     </header>
   );
@@ -67,7 +73,6 @@ function SiteFooter() {
 export function Closing({ title, note = false }: { title: string; note?: boolean }) {
   return (
     <section className="closing" aria-labelledby="closing-title">
-      <p className="kicker">{closing.kicker}</p>
       <h2 id="closing-title">{title}</h2>
       {note && <p className="closing-body">{closing.body}</p>}
       <a className="closing-email" href={mailto}>
@@ -81,13 +86,13 @@ export function Closing({ title, note = false }: { title: string; note?: boolean
 export function WorkShot({ item, eager = false }: { item: WorkItem; eager?: boolean }) {
   return (
     <span className="work-shot">
-      <img
+      <Image
         src={item.image}
         alt={`The ${item.name} ${item.label.toLowerCase().includes("app") ? "app" : "website"}`}
         width={1600}
         height={1000}
-        loading={eager ? "eager" : "lazy"}
-        decoding="async"
+        sizes="(max-width: 760px) 100vw, (max-width: 1240px) 70vw, 900px"
+        priority={eager}
       />
     </span>
   );

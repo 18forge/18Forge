@@ -15,8 +15,7 @@ function withEmailLinks(text: string) {
   ));
 }
 
-// A small round button in the bottom right corner that opens a short
-// conversation panel. The conversation lives only in this browser tab.
+// "Ask us" in the header opens a short conversation panel just below it. The conversation lives only in this browser tab.
 export function Chat() {
   const [open, setOpen] = useState(false);
   const [turns, setTurns] = useState<Turn[]>([]);
@@ -133,13 +132,9 @@ export function Chat() {
         type="button"
         className="chat-toggle"
         aria-expanded={open}
-        aria-label={open ? assistant.close : assistant.open}
-        title={open ? assistant.close : assistant.open}
         onClick={() => setOpen(!open)}
       >
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
-          <path d="M12 3.5c-5 0-9 3.4-9 7.7 0 2.3 1.2 4.4 3.1 5.8L5.4 20.5l4.3-2.2c.7.2 1.5.3 2.3.3 5 0 9-3.4 9-7.6S17 3.5 12 3.5z" />
-        </svg>
+        {assistant.open}
       </button>
     </div>
   );

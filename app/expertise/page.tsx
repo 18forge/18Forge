@@ -3,7 +3,7 @@ import { closing, disciplines, expertise, machinery, site, work } from "../conte
 import { Closing, SiteShell, WorkLinks } from "../site-chrome";
 
 export const metadata: Metadata = {
-  title: `${expertise.kicker} | ${site.title}`,
+  title: `${expertise.name} | ${site.title}`,
   description: expertise.metaDescription,
   alternates: { canonical: expertise.path },
 };
@@ -12,7 +12,6 @@ export default function ExpertisePage() {
   return (
     <SiteShell>
       <section className="page-head" aria-labelledby="page-title">
-        <p className="kicker">{expertise.kicker}</p>
         <h1 id="page-title">{expertise.title}</h1>
         <p className="page-intro">{expertise.intro}</p>
       </section>
@@ -23,9 +22,6 @@ export default function ExpertisePage() {
           return (
             <section key={item.id} id={item.id} className="discipline" aria-labelledby={`${item.id}-title`}>
               <header className="discipline-head">
-                <span className="numeral" aria-hidden="true">
-                  {item.numeral}
-                </span>
                 <h2 id={`${item.id}-title`}>{item.title}</h2>
                 <p className="discipline-lede">{item.summary}</p>
                 <p className="discipline-body">{item.body}</p>
@@ -47,7 +43,7 @@ export default function ExpertisePage() {
               {item.id === "build" && (
                 <aside className="clockwork" aria-labelledby="clockwork-title">
                   <div>
-                    <p className="kicker">{machinery.kicker}</p>
+                    <p className="clockwork-label">{machinery.label}</p>
                     <h3 id="clockwork-title">{machinery.title}</h3>
                     <p className="clockwork-body">{machinery.body}</p>
                   </div>
