@@ -50,9 +50,15 @@
 
 - 2026-12-18: Next.js 16.4.0 to 16.4.6 (critical advisories, including one in the image optimizer the portfolio pictures now use), and the semver it pulls in through sharp updated. npm audit shows no vulnerabilities. Merged audit-fixes into main on Sacha's go. The Vercel production build of that merge failed (deployment dpl_C4UPFJdpXG5iWajqTsof1P1jyhbm); 18forge.com kept serving the previous version. The same code installs and builds cleanly from scratch locally, so the cause is in the Vercel build log, which needs access to the 18-forge Vercel team. The new hero headline and subhead are still open to Sacha's wording.
 
+- 2026-12-18: Why the Vercel builds fail. Both production builds of main (dpl_C4UPFJdpXG5iWajqTsof1P1jyhbm and dpl_HtBNTEqQQCcBv3PGH7Z7xo7KtuXo) and two preview builds of look-pass (Node 24 and Node 22) stop within half a second with "Resource provisioning failed" and no build log: Vercel never starts the build, so the code is not the cause (it builds cleanly locally). 18forge.com is unaffected and still serves the 16 October version (dpl_HoWRYyQZqPj5EARsBxtiCKWaarMb). Likely an account matter on the 18-forge team (plan, billing or usage limit); to check in the Vercel dashboard or with Vercel support.
+- 2026-12-18: Branch look-pass on top of main: "one point of contact" now appears once (About), the Expertise title is "What we do, in detail." and its intro and the Expertise and About descriptions lose the slogan lines. Phone and desktop screenshots from a local production build were sent to Sacha. Not live; production waits for Sacha's yes.
+- 2026-12-18: Main already holds the unreleased redesign, so the first successful production build of main (any push to main) puts it live. Keep main pushes on hold until Sacha says yes, or switch production auto-deploy off first.
+- 2026-12-18: The Vercel CLI on the Mac is signed in to an account outside the 18-forge team; deployments go through the Vercel connector instead.
+
 ## Open items
 
-- Read the failed Vercel build log for the 18 December merge (Vercel dashboard, team 18-forge, project 18forge), fix, and redeploy.
+- Vercel builds fail with "Resource provisioning failed" (see 2026-12-18): check the 18-forge team's plan and billing in the Vercel dashboard, then redeploy the look-pass preview for Sacha.
+- Sacha's yes to put the redesign live (merge look-pass into main).
 
 - Selected work: when ta-nnin.be launches, swap the Ta-nnin url and domain in app/content.ts and drop soon: true. Write-ups come from each project's own notes; screenshots are in public/work.
 - Assistant: Sacha to choose the model and add ANTHROPIC_API_KEY (and ASSISTANT_MODEL if not the default) on Production in Vercel, then redeploy.
