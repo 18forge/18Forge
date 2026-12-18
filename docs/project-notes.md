@@ -54,10 +54,10 @@
 - 2026-12-18: Branch look-pass on top of main: "one point of contact" now appears once (About), the Expertise title is "What we do, in detail." and its intro and the Expertise and About descriptions lose the slogan lines. Phone and desktop screenshots from a local production build were sent to Sacha. Not live; production waits for Sacha's yes.
 - 2026-12-18: Main already holds the unreleased redesign, so the first successful production build of main (any push to main) puts it live. Keep main pushes on hold until Sacha says yes, or switch production auto-deploy off first.
 - 2026-12-18: The Vercel CLI on the Mac is signed in to an account outside the 18-forge team; deployments go through the Vercel connector instead.
+- 2026-12-18: Cause found and fixed. The Vercel Supabase integration (supabase-pink-xylophone, never used by the code) was paused for inactivity, and every build stopped while Vercel tried to provision it and a Supabase preview branch. Sacha deleted that database in Vercel. The look-pass preview then built: https://18forge-2erynzbyw-18-forge.vercel.app (dpl_2ZJ2HDbkB568dhFXkGi86Zfh7cXw, behind Vercel login). Builds now work, so the next push to main goes live with the redesign.
 
 ## Open items
 
-- Vercel builds fail with "Resource provisioning failed" (see 2026-12-18): check the 18-forge team's plan and billing in the Vercel dashboard, then redeploy the look-pass preview for Sacha.
 - Sacha's yes to put the redesign live (merge look-pass into main).
 
 - Selected work: when ta-nnin.be launches, swap the Ta-nnin url and domain in app/content.ts and drop soon: true. Write-ups come from each project's own notes; screenshots are in public/work.
