@@ -48,9 +48,11 @@
 
 - 2026-12-18: Five old feature branches with tool names deleted from GitHub (their work was already on main). A copy is kept on the computer they were removed from as local backup/project-thread-* branches. Main still shows one old merge message naming one of them (PR #17); rewriting it would need a force-push to main.
 
-- 2026-12-18: Next.js 16.4.0 to 16.4.6 (critical advisories, including one in the image optimizer the portfolio pictures now use), and the semver it pulls in through sharp updated. npm audit shows no vulnerabilities. Merged audit-fixes into main on Sacha's go, which deploys 18forge.com. The new hero headline and subhead are live and still open to Sacha's wording.
+- 2026-12-18: Next.js 16.4.0 to 16.4.6 (critical advisories, including one in the image optimizer the portfolio pictures now use), and the semver it pulls in through sharp updated. npm audit shows no vulnerabilities. Merged audit-fixes into main on Sacha's go. The Vercel production build of that merge failed (deployment dpl_C4UPFJdpXG5iWajqTsof1P1jyhbm); 18forge.com kept serving the previous version. The same code installs and builds cleanly from scratch locally, so the cause is in the Vercel build log, which needs access to the 18-forge Vercel team. The new hero headline and subhead are still open to Sacha's wording.
 
 ## Open items
+
+- Read the failed Vercel build log for the 18 December merge (Vercel dashboard, team 18-forge, project 18forge), fix, and redeploy.
 
 - Selected work: when ta-nnin.be launches, swap the Ta-nnin url and domain in app/content.ts and drop soon: true. Write-ups come from each project's own notes; screenshots are in public/work.
 - Assistant: Sacha to choose the model and add ANTHROPIC_API_KEY (and ASSISTANT_MODEL if not the default) on Production in Vercel, then redeploy.
