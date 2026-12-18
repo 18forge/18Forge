@@ -27,9 +27,6 @@ function Case({ item, index, layout }: { item: WorkItem; index: number; layout: 
       </a>
       <div className="case-copy">
         <header className="case-head">
-          <span className="case-index" aria-hidden="true">
-            {String(index + 1).padStart(2, "0")}
-          </span>
           <p className="case-label">{item.label}</p>
           <h2 id={`${item.slug}-title`}>{item.name}</h2>
         </header>
@@ -78,7 +75,6 @@ export default function WorkPage() {
   return (
     <SiteShell>
       <section className="page-head" aria-labelledby="page-title">
-        <p className="kicker">{work.kicker}</p>
         <h1 id="page-title">{work.title}</h1>
         <p className="page-intro">{workPage.intro}</p>
       </section>
@@ -91,8 +87,7 @@ export default function WorkPage() {
 
       {concepts.length > 0 && (
         <section className="section concepts" aria-labelledby="concepts-title">
-          <header className="section-head">
-            <p className="kicker">{workPage.conceptsKicker}</p>
+          <header className="concepts-head">
             <h2 id="concepts-title">{workPage.conceptsTitle}</h2>
             <p className="section-intro">{workPage.conceptsIntro}</p>
           </header>

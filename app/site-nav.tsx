@@ -83,16 +83,13 @@ export function SiteNav() {
 
       <div id="site-menu" ref={panel} className="menu-panel" data-open={open} hidden={!open}>
         <ol className="menu-list">
-          {[nav.home, ...nav.items].map((item, i) => (
+          {[nav.home, ...nav.items].map((item) => (
             <li key={item.href}>
               <a
                 href={item.href}
                 aria-current={current(item.href) ? "page" : undefined}
                 onClick={() => setOpen(false)}
               >
-                <span className="menu-index" aria-hidden="true">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
                 {item.label}
               </a>
             </li>

@@ -3,6 +3,8 @@
 export const site = {
   name: "18 Forge",
   title: "18 Forge",
+  // The home page tab title, so search results say what we do.
+  homeTitle: "18 Forge | Brands, websites and launches for luxury houses",
   url: "https://18forge.com",
   description:
     "An independent creative company for luxury houses, hospitality, family offices and startups. We create, build, advise and arrange: brands, campaigns, websites, apps, AI systems, strategy and travel.",
@@ -25,38 +27,23 @@ export const nav = {
 };
 
 export const hero = {
-  eyebrow: "Independent creative company",
-  disciplines: "Strategy / Creative / Technology / Experiences",
-  headline: "We make people want things.",
-  headlineAccent: "Then we make them easy to buy.",
+  headline:
+    "From the first sketch of a name to the day the doors open, the same few people do the work.",
   subhead:
-    "We turn ambitious ideas into brands, products and experiences that work in the real world, with one trusted point of contact.",
+    "An independent creative company making brands, websites, apps and launches for luxury houses, hospitality, family offices and startups.",
   cta: "Start a conversation",
   secondary: "See the work",
 };
 
-export const ticker = [
-  "Brands",
-  "Campaigns",
-  "Websites",
-  "Apps",
-  "AI systems",
-  "Strategy",
-  "Travel",
-  "Content",
-];
-
 // The four disciplines. The landing page shows the summary line; the
 // Expertise page shows the body and what sits under each one.
 export const disciplines = {
-  kicker: "What we do",
-  title: "Four disciplines. One point of contact.",
+  title: "What we take on.",
   intro: "The whole job under one roof, so nothing gets lost between suppliers.",
   more: "Our expertise",
   items: [
     {
       id: "create",
-      numeral: "01",
       title: "Create",
       summary: "Brands, campaigns, creative and content.",
       body: "Identity, film, print and social, made by hand and made to sell.",
@@ -69,7 +56,6 @@ export const disciplines = {
     },
     {
       id: "build",
-      numeral: "02",
       title: "Build",
       summary: "Websites, apps, AI and the systems behind them.",
       body: "Designed, built and looked after by the same people who wrote the brief.",
@@ -82,7 +68,6 @@ export const disciplines = {
     },
     {
       id: "advise",
-      numeral: "03",
       title: "Advise",
       summary: "Strategy, positioning, launches and growth.",
       body: "Pricing, launches and introductions, through to the campaigns that close the sale.",
@@ -95,7 +80,6 @@ export const disciplines = {
     },
     {
       id: "experience",
-      numeral: "04",
       title: "Experience",
       summary: "Travel, hospitality, events and bespoke arrangements.",
       body: "Journeys, events and the arrangements that are hard to delegate to just anyone.",
@@ -114,7 +98,7 @@ export type DisciplineId = (typeof disciplines.items)[number]["id"];
 // The /expertise page.
 export const expertise = {
   path: "/expertise",
-  kicker: "Expertise",
+  name: "Expertise",
   title: "Everything under one roof.",
   intro:
     "From first idea to finished result. Creative, technology, strategy and experiences, coordinated through one accountable point of contact, so the brand, the website and the launch all come from the same conversation.",
@@ -125,7 +109,7 @@ export const expertise = {
 
 // The AI section, shown under Build on the Expertise page.
 export const machinery = {
-  kicker: "AI, with people in charge",
+  label: "AI, with people in charge",
   title: "A little clockwork, beautifully dressed.",
   body: "We put AI to work for companies and for families. The machine takes the repetitive work; a named person on our side is accountable for every system, and nothing reaches your clients without the checks you agree.",
   examples: [
@@ -142,7 +126,6 @@ export const machinery = {
 export const work = {
   id: "work",
   path: "/portfolio",
-  kicker: "Selected work",
   title: "A few of the houses we have dressed.",
   intro: "These are some of the projects our founders have led.",
   // Shown on projects marked soon, before their own address is live.
@@ -267,7 +250,6 @@ export const workPage = {
   live: "Live",
   expertise: "Expertise",
   visit: "Visit",
-  conceptsKicker: "Independent concepts",
   conceptsTitle: "Proposals of our own.",
   conceptsIntro:
     "Uncommissioned ideas, made to show what a place could become. Names and details are placeholders, and no client has endorsed or chosen them.",
@@ -278,11 +260,11 @@ export const workPage = {
 // The /about page.
 export const about = {
   path: "/about",
-  kicker: "About",
+  name: "About",
   title: "Independent, and close to the work.",
   intro:
     "18 Forge is an independent creative company. We like to see an idea through, from the first conversation to the last detail, with the same people beside you all the way.",
-  approachKicker: "How we work",
+  approachTitle: "How we work",
   principles: [
     {
       title: "Independent",
@@ -311,7 +293,6 @@ export const about = {
 
 // Who we work for, on the About page. work: projects that show the fit.
 export const houses = {
-  kicker: "Who we work for",
   title: "The people we tend to work with.",
   items: [
     {
@@ -342,7 +323,6 @@ export const houses = {
 // heading, so no line repeats across the site; the landing page also
 // carries the longer note.
 export const closing = {
-  kicker: "Contact",
   title: "Tell us what you are working on.",
   home: "Tell us what you are working on.",
   expertise: "A project in mind?",
@@ -356,10 +336,10 @@ export const footer = {
   backToTop: "Back to top",
 };
 
-// The small assistant in the bottom right corner. It only appears when the
+// The small assistant, opened from "Ask us" in the header. It only appears when the
 // ANTHROPIC_API_KEY environment variable is set on the host.
 export const assistant = {
-  open: "Ask a question",
+  open: "Ask us",
   close: "Close",
   title: "Ask 18 Forge",
   greeting:
