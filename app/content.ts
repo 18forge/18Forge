@@ -99,12 +99,12 @@ export type DisciplineId = (typeof disciplines.items)[number]["id"];
 export const expertise = {
   path: "/expertise",
   name: "Expertise",
-  title: "Everything under one roof.",
+  title: "What we do, in detail.",
   intro:
-    "From first idea to finished result. Creative, technology, strategy and experiences, coordinated through one accountable point of contact, so the brand, the website and the launch all come from the same conversation.",
+    "Creative, technology, strategy and experiences in one team, so the brand, the website and the launch come out of the same conversation instead of three suppliers.",
   seeIn: "See it in",
   metaDescription:
-    "Everything under one roof: brands, campaigns, websites, apps, AI systems, strategy and travel, through one point of contact.",
+    "Brands, campaigns, websites, apps, AI systems, strategy and travel, made by one independent team.",
 };
 
 // The AI section, shown under Build on the Expertise page.
@@ -288,7 +288,7 @@ export const about = {
     },
   ],
   metaDescription:
-    "An independent creative company with one trusted point of contact, for luxury houses, hospitality, family offices and startups.",
+    "An independent creative company for luxury houses, hospitality, family offices and startups.",
 };
 
 // Who we work for, on the About page. work: projects that show the fit.
